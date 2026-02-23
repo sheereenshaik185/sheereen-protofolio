@@ -1,0 +1,85 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    color: #333;
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    padding: 20px 0;
+    background-color: #ffe0b2; /* Title Slide Color */
+    margin: 0;
+}
+
+/* Navigation Links */
+nav {
+    text-align: center;
+    background-color: #ffcc80; /* Navigation Slide Color */
+    padding: 10px 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2980b9;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    color: #e74c3c;
+}
+
+/* Sections as Slides */
+section {
+    padding: 40px 20px;
+}
+
+/* Different background colors for each section */
+#about {
+    background-color: #f9f9f9;
+}
+
+#education {
+    background-color: #e1f5fe;
+}
+
+#skills {
+    background-color: #fff3e0;
+}
+
+#projects {
+    background-color: #ede7f6;
+}
+
+#contact {
+    background-color: #fce4ec;
+}
+
+/* Card Container */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+/* Individual Card */
+.card {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: #888;
+    padding: 10px 0;
+}
